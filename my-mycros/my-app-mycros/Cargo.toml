@@ -1,0 +1,12 @@
+[package]
+name = "my-app-mycros"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "my_app_mycros"
+path = "src/lib.rs"
+proc-macro = true
+
+[dependencies]
+syn = "2.0.104"

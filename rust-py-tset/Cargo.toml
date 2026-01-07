@@ -1,0 +1,14 @@
+[package]
+name = "rust-py-tset"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[lib]
+name = "rust_core"
+crate-type = ["cdylib"]
+
+[dependencies.pyo3]
+version = "0.25.1"
+features = ["extension-module"]

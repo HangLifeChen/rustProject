@@ -1,0 +1,11 @@
+[package]
+name = "my-mycros"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+darling = "0.21.0"
+my-app-mycros={path = "my-app-mycros"}
+proc-macro2 = "1.0.95"
+quote = "1.0.40"
+syn = "2.0.104"
